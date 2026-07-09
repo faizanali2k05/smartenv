@@ -25,5 +25,5 @@ PORT = env.int("PORT", default=8000)
 ## Installation
 
 ```bash
-pip install smartenv
+pip install smartenv-py
 ```
